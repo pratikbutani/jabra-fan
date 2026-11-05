@@ -1,12 +1,11 @@
-# 🌀 Jabra Fan Pro Max: Bhidu Coolant System (DevFest Stage Edition)
+# 🌀 Jabra Fan Pro Max: Bhidu Coolant System (Web Edition)
 
 > **"E bhai, baju me re thoda... hawaa aane de! Aakkhi public ko pata hai, asli thandak kahan se milti hai!"**  
-> *Official Entry for **The Dumb Ideas Challenge** — GDG MAD &bull; DevFest Mumbai 2026*
+> *Zero-Hardware Desi Room Ventilation: Speaker se niklega toofani hawa. 100% cooling, 0% electricity bill.*
 
 [![Live Demo](https://img.shields.io/badge/LIVE_DEMO-jabrafan.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://jabrafan.vercel.app)
 [![Google Play](https://img.shields.io/badge/Google_Play-Android_App-34A853?style=for-the-badge&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.swastik.jabra.fan.summer)
 [![GitHub Repo](https://img.shields.io/badge/GitHub-pratikbutani%2Fjabra--fan-181717?style=for-the-badge&logo=github)](https://github.com/pratikbutani/jabra-fan)
-[![DevFest Mumbai](https://img.shields.io/badge/DevFest_Mumbai_2026-GDG_MAD-4285F4?style=for-the-badge&logo=google)](https://devfestmumbai.com)
 [![Made with Love in India](https://img.shields.io/badge/Made_with_❤️-in_India-FF9933?style=for-the-badge)](https://pratikbutani.com)
 [![Built with Google AI Studio](https://img.shields.io/badge/Built_with-Google_AI_Studio-4285F4?style=for-the-badge&logo=google)](https://aistudio.google.com)
 [![Creator](https://img.shields.io/badge/Created_by-Pratik_Butani-000000?style=for-the-badge)](https://pratikbutani.com)
@@ -27,7 +26,7 @@ Commercial cooling hardware (fans, air conditioners, heat pumps) suffer from an 
 
 When your device's speakers are pointed directly at your face, the sound pressure differential simulates localized room ventilation, dropping perceived ambient temperature into sub-zero absurdity while pushing your computer's CPU to maximum thermal output.
 
-Built specifically for a live presentation in front of **1,500 developers** at DevFest Mumbai 2026, featuring a **Zero-Scroll Widescreen Stage Cockpit**, crowd interaction triggers, and 100% Mumbai Bhidu dialect.
+Featuring a **Zero-Scroll Widescreen Cockpit**, crowd interaction triggers, and 100% Mumbai Bhidu dialect.
 
 ---
 

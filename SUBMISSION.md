@@ -1,11 +1,11 @@
-# 📋 GDG MAD "The Dumb Ideas Challenge" — Form Submission Kit (Stage Edition)
+# 📋 "The Dumb Ideas Challenge" — Form Submission Kit (Stage Edition)
 
 Direct Form Link: **https://tally.so/r/68bYBA**
 
 ---
 
 ### 1. Your Name
-> *(Your full real name, as registered with DevFest Mumbai)*
+> *(Your full real name)*
 ```text
 Pratik Butani
 ```
@@ -48,29 +48,29 @@ https://jabrafan.vercel.app
 ---
 
 ### 5. Public Post Link
-> *Link to your post on X, Instagram, or LinkedIn showing you built this in public and tagged GDG MAD (@gdgmad).*
+> *Link to your post on X, Instagram, or LinkedIn showing you built this in public.*
 
 **Template for your Social Post (X / LinkedIn / Instagram):**
 
 > 🗣️ "E bhai, baju me re thoda... hawaa aane de!"
 > Aakkhi public ko pata hai, asli thandak kahan se milti hai! 🌀❄️
 > 
-> Presenting **Jabra Fan Pro Max: Bhidu Coolant System (Stage Edition)**!
-> Zero-hardware cooling designed for DevFest Mumbai 2026. Zero-scroll widescreen cockpit jisme Table Fan, Chhat Pankha, aur 5-Star Split AC (with remote beep & motorized flap) laptop ke speaker se toofani hawa phekta hai!
+> Presenting **Jabra Fan Pro Max: Bhidu Coolant System**!
+> Zero-hardware cooling designed for the web. Zero-scroll widescreen cockpit jisme Table Fan, Chhat Pankha, aur 5-Star Split AC (with remote beep & motorized flap) laptop ke speaker se toofani hawa phekta hai!
 > 
-> Features stage hotkeys, crowd blast buttons, aur 1,500 public vibe check!
+> Features stage hotkeys, crowd blast buttons, aur public vibe check!
 > 
 > 🔗 Live on Vercel: https://jabrafan.vercel.app
 > 💻 GitHub: https://github.com/pratikbutani/jabra-fan
 > 
-> Built for The Dumb Ideas Challenge by @gdgmad ahead of DevFest Mumbai 2026! 🔥💻
+> Built for The Dumb Ideas Challenge! 🔥💻
 > 
-> #DumbIdeasChallenge #DevFestMumbai #GDGMAD #BuildInPublic #Canvas2D #WebAudioAPI #JabraFan
+> #DumbIdeasChallenge #BuildInPublic #Canvas2D #WebAudioAPI #JabraFan
 
 ---
 
-### 6. The email you've used to sign up for DevFest
-> *The email you used to register at https://devfestmumbai.com/*
+### 6. Email Address
+> *Your contact email address*
 
 ```text
 <your-email-address>
